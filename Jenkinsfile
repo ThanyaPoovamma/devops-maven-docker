@@ -17,13 +17,14 @@ pipeline {
 
         stage('Build Docker Image') {
             steps {
-                bat 'docker build -t devops-demo:1.0 .'
+               bat '"C:\\Users\\thany\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" build -t devops-demo:1.0 .'
+
             }
         }
 
         stage('Run Docker Container') {
             steps {
-                bat 'docker run --rm devops-demo:1.0'
+               bat '"C:\\Users\\thany\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" run --rm devops-demo:1.0'
             }
         }
     }
